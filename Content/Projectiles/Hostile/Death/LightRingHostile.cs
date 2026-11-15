@@ -2,6 +2,7 @@
 using NeoParacosm.Core.Systems.Assets;
 using NeoParacosm.Core.Systems.Drawing;
 using NeoParacosm.Core.Systems.Particles;
+using NeoParacosm.Core.Systems.Particles.Renderers;
 using Terraria.Graphics.Shaders;
 
 namespace NeoParacosm.Content.Projectiles.Hostile.Death;
@@ -49,6 +50,18 @@ public class LightRingHostile : ModProjectile, IShaderProjectile
 
     public override bool PreAI()
     {
+        ParticleSystem.SpawnParticle<AfterDustParticleRendererGlowy>(
+            ParticleID.Glowy,
+            Projectile.RandomPos(),
+            Vector2.Zero,
+            Main.rand.NextFromList(Color.White, Color.LightYellow),
+            1f,
+            scale: Main.rand.NextFloat(0.5f, 1f),
+            data0: 30,
+            data1: 10f,
+            data2: 15f, 
+            data3: 0.95f
+            );
         if (PreAITimer < WaitTime)
         {
             if (PreAITimer == 0)

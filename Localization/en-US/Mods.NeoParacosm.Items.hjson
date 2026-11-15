@@ -3045,3 +3045,22 @@ SecretsOfTheShadows: {
 		Magic critical strikes inflict Shadowflame
 		'''
 }
+
+BlackCannon: {
+	DisplayName: Black Cannon
+	Tooltip: ""
+}
+
+CandyCoroner: {
+	DisplayName: Candy Coroner
+	Tooltip:
+	'''
+	Left click to fire a large burst of candy corns
+	Right click to fire a large burst of explosive Jack 'O Lanterns
+	'''
+}
+
+TheGetaway: {
+	DisplayName: The Getaway
+	Tooltip: ""
+}
