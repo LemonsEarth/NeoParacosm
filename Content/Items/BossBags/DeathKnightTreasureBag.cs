@@ -1,5 +1,5 @@
 ﻿using NeoParacosm.Content.Items.Accessories.Movement;
-using NeoParacosm.Content.Items.Armor.Generic.DeathKnight;
+using NeoParacosm.Content.Items.Armor.Melee.DeathKnight;
 using NeoParacosm.Content.Items.Materials;
 using Terraria.GameContent.ItemDropRules;
 

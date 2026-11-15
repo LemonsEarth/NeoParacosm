@@ -1167,8 +1167,9 @@ DeathKnightHelmet: {
 	DisplayName: Death Knight Helmet
 	Tooltip:
 		'''
-		Increases damage by {0}%
-		Increases critical strike chance by {1}%
+		Increases melee and magic damage by {0}%
+		Increases melee and magic critical strike chance by {1}%
+		Increases maximum mana by {2}
 		'''
 }
 
@@ -1176,8 +1177,9 @@ DeathKnightChestplate: {
 	DisplayName: Death Knight Chestplate
 	Tooltip:
 		'''
-		Increases damage by {0}%
-		Increases critical strike chance by {1}%
+		Increases melee and magic damage by {0}%
+		Increases melee speed by {1}%
+		Increases holy and lightning spell damage by {2}%
 		'''
 }
 
@@ -1186,7 +1188,7 @@ DeathKnightGreaves: {
 	Tooltip:
 		'''
 		Increases movement speed by {0}%
-		Increases critical strike chance by {1}%
+		Increases melee and magic critical strike chance by {1}%
 		'''
 }
 
@@ -3054,13 +3056,49 @@ BlackCannon: {
 CandyCoroner: {
 	DisplayName: Candy Coroner
 	Tooltip:
-	'''
-	Left click to fire a large burst of candy corns
-	Right click to fire a large burst of explosive Jack 'O Lanterns
-	'''
+		'''
+		Left click to fire a large burst of candy corns
+		Right click to fire a large burst of explosive Jack 'O Lanterns
+		'''
 }
 
 TheGetaway: {
 	DisplayName: The Getaway
 	Tooltip: ""
+}
+
+MartianPowerHelm: {
+	SetBonus:
+		'''
+		Increases maximum number of minions and sentries by 2
+		While mounted, increases ranged and summon damage by 20% and ranged critical strike chance by 10%
+		'''
+	DisplayName: Martian Power Helm
+	Tooltip:
+		'''
+		Increases ranged and summon damage by {0}%
+		Increases ranged critical strike chance by {1}%
+		Increases maximum number of minions and sentries by {2}
+		'''
+}
+
+MartianHoverModule: {
+	DisplayName: Martian Hover Module
+	Tooltip:
+		'''
+		Increases movement speed by {0}%
+		Increases ranged critical strike chance by {1}%
+		Increases maximum sentries by {2}
+		Increases flight time by {3}%
+		'''
+}
+
+MartianPowerArmor: {
+	DisplayName: Martian Power Armor
+	Tooltip:
+		'''
+		Increases ranged and summon damage by {0}%
+		Increases ranged attack speed by {1}%
+		Increases maximum number of minions and sentries by {2}
+		'''
 }

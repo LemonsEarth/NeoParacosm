@@ -1,16 +1,18 @@
-﻿using NeoParacosm.Content.Projectiles.Friendly.Special;
+﻿using NeoParacosm.Content.Items.Weapons.Magic.Spells;
+using NeoParacosm.Content.Projectiles.Friendly.Special;
 using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.Localization;
 
-namespace NeoParacosm.Content.Items.Armor.Generic.DeathKnight;
+namespace NeoParacosm.Content.Items.Armor.Melee.DeathKnight;
 
 [AutoloadEquip(EquipType.Head)]
 public class DeathKnightHelmet : ModItem
 {
-    static readonly float damageBoost = 3;
-    static readonly float critChanceBoost = 3;
-    public override LocalizedText Tooltip => base.Tooltip.WithFormatArgs(damageBoost, critChanceBoost);
+    static readonly float damageBoost = 4;
+    static readonly float critChanceBoost = 4;
+    static readonly int manaBoost = 60;
+    public override LocalizedText Tooltip => base.Tooltip.WithFormatArgs(damageBoost, critChanceBoost, manaBoost);
 
     public static LocalizedText setBonusText;
 
@@ -30,8 +32,11 @@ public class DeathKnightHelmet : ModItem
 
     public override void UpdateEquip(Player player)
     {
-        player.GetDamage(DamageClass.Generic) += damageBoost / 100f;
-        player.GetCritChance(DamageClass.Generic) += critChanceBoost;
+        player.GetDamage(DamageClass.Melee) += damageBoost / 100f;
+        player.GetDamage(DamageClass.Magic) += damageBoost / 100f;
+        player.GetCritChance(DamageClass.Melee) += critChanceBoost;
+        player.GetCritChance(DamageClass.Magic) += critChanceBoost;
+        player.statManaMax2 += manaBoost;
     }
 
     public override void UpdateInventory(Player player)
@@ -69,17 +74,19 @@ public class DeathKnightArmorPlayer : ModPlayer
     float ReviveCritBoost1 = 6;
     float ReviveMeleeSpeedBoost1 = 6;
     float ReviveManaCostReduction1 = 6;
-    float ReviveRangedCritChance1 = 5;
     float ReviveDRBoost1 = 10;
     int ReviveAggroBoost1 = 300;
+    float ReviveSpellDamageBoost1 = 15;
+    float ReviveSpellExpertiseBoost1 = 15;
 
     float ReviveDamageBoost2 = 25;
     float ReviveCritBoost2 = 12;
     float ReviveMeleeSpeedBoost2 = 12;
     float ReviveManaCostReduction2 = 18;
-    float ReviveRangedCritChance2 = 12;
     float ReviveDRBoost2 = 20;
     int ReviveAggroBoost2 = 1000;
+    float ReviveSpellDamageBoost2 = 15;
+    float ReviveSpellExpertiseBoost2 = 15;
 
     public override void ResetEffects()
     {
@@ -98,19 +105,27 @@ public class DeathKnightArmorPlayer : ModPlayer
                 Player.GetDamage(DamageClass.Generic) += ReviveDamageBoost1 / 100f;
                 Player.GetCritChance(DamageClass.Generic) += ReviveCritBoost1;
                 Player.GetAttackSpeed(DamageClass.Melee) += ReviveMeleeSpeedBoost1 / 100f;
-                Player.GetCritChance(DamageClass.Ranged) += ReviveRangedCritChance1;
                 Player.manaCost -= ReviveManaCostReduction1 / 100f;
                 Player.endurance += ReviveDRBoost1 / 100f;
                 Player.aggro += ReviveAggroBoost1;
+                Player.AddElementalDamageBoost(SpellElement.Holy, ReviveSpellDamageBoost1 / 100f);
+                Player.AddElementalDamageBoost(SpellElement.Lightning, ReviveSpellDamageBoost1 / 100f);
+                Player.AddElementalExpertiseBoost(SpellElement.Holy, ReviveSpellExpertiseBoost1 / 100f);
+                Player.AddElementalExpertiseBoost(SpellElement.Lightning, ReviveSpellExpertiseBoost1 / 100f);
                 break;
             case 2:
                 Player.GetDamage(DamageClass.Generic) += ReviveDamageBoost2 / 100f;
                 Player.GetCritChance(DamageClass.Generic) += ReviveCritBoost2;
                 Player.GetAttackSpeed(DamageClass.Melee) += ReviveMeleeSpeedBoost2 / 100f;
-                Player.GetCritChance(DamageClass.Ranged) += ReviveRangedCritChance2;
                 Player.manaCost -= ReviveManaCostReduction2 / 100f;
                 Player.endurance += ReviveDRBoost2 / 100f;
                 Player.aggro += ReviveAggroBoost2;
+                Player.AddElementalDamageBoost(SpellElement.Holy, ReviveSpellDamageBoost2 / 100f);
+                Player.AddElementalDamageBoost(SpellElement.Lightning, ReviveSpellDamageBoost2 / 100f);
+                Player.AddElementalExpertiseBoost(SpellElement.Holy, ReviveSpellExpertiseBoost2 / 100f);
+                Player.AddElementalExpertiseBoost(SpellElement.Lightning, ReviveSpellExpertiseBoost2 / 100f);
+
+                Player.AddElementalExpertiseBoost(SpellElement.Dark, ReviveSpellExpertiseBoost2 / 100f);
                 break;
         }
 

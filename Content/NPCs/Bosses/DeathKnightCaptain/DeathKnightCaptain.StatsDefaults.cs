@@ -1,5 +1,5 @@
 ﻿using NeoParacosm.Content.Biomes.DeadForest;
-using NeoParacosm.Content.Items.Armor.Generic.DeathKnight;
+using NeoParacosm.Content.Items.Armor.Melee.DeathKnight;
 using NeoParacosm.Content.Items.BossBags;
 using NeoParacosm.Content.Items.Materials;
 using NeoParacosm.Content.Projectiles.Hostile.Death;

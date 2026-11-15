@@ -1,11 +1,11 @@
 ﻿using Terraria.Localization;
 
-namespace NeoParacosm.Content.Items.Armor.Generic.DeathKnight;
+namespace NeoParacosm.Content.Items.Armor.Melee.DeathKnight;
 
 [AutoloadEquip(EquipType.Legs)]
 public class DeathKnightGreaves : ModItem
 {
-    static readonly float moveSpeedBoost = 8;
+    static readonly float moveSpeedBoost = 12;
     static readonly float critChanceBoost = 3;
     public override LocalizedText Tooltip => base.Tooltip.WithFormatArgs(moveSpeedBoost, critChanceBoost);
 
@@ -21,7 +21,8 @@ public class DeathKnightGreaves : ModItem
     public override void UpdateEquip(Player player)
     {
         player.moveSpeed += moveSpeedBoost / 100f;
-        player.GetCritChance(DamageClass.Generic) += critChanceBoost;
+        player.GetCritChance(DamageClass.Melee) += critChanceBoost;
+        player.GetCritChance(DamageClass.Magic) += critChanceBoost;
     }
 
     public override void AddRecipes()
