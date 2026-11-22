@@ -53,7 +53,7 @@ public class AscendedCrimsonHelmet : AscendedGlowItem
         player.statManaMax2 += setBonusMana;
         player.maxTurrets += setBonusSentryBoost;
 
-        if (Main.myPlayer == player.whoAmI && KeybindSystem.CrimsonSacrifice.JustPressed && !player.HasBuff(BuffType<CrimsonSacrificeCooldown>()))
+        if (Main.myPlayer == player.whoAmI && KeybindSystem.ArmorAbility.JustPressed && !player.HasBuff(BuffType<CrimsonSacrificeCooldown>()))
         {
             SoundEngine.PlaySound(SoundID.DD2_DarkMageSummonSkeleton with { PitchRange = (-0.2f, 0.2f) }, player.Center);
             player.AddBuff(BuffType<CrimsonSacrificeDebuff>(), 600);

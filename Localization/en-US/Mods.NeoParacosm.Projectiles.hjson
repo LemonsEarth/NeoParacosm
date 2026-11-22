@@ -279,3 +279,6 @@ TheDarkOfNightProjectile.DisplayName: The Dark Of Night Projectile
 TheDarkOfNightSmallProj.DisplayName: The Dark Of Night Small Proj
 IcyMistProj.DisplayName: Icy Mist Proj
 OrbitingMagicStar.DisplayName: Orbiting Magic Star
+MartianPowerDrone.DisplayName: Martian Power Drone
+MartianPowerDroneProjectile.DisplayName: Martian Power Drone Projectile
+MartianPowerShield.DisplayName: Martian Power Shield

@@ -40,6 +40,10 @@ public class MartianHoverModule : ModItem
 
     public override void EquipFrameEffects(Player player, EquipType type)
     {
+        if (player.mount.Active)
+        {
+            return;
+        }
         ParticleSystem.SpawnParticle<AfterDustParticleRendererGlowy>(
             ParticleID.Glowy,
             player.Center + new Vector2(Main.rand.NextFloat(-player.width / 2f, player.width / 2f), 0),
@@ -54,7 +58,6 @@ public class MartianHoverModule : ModItem
             );
         for (int i = 0; i < 5; i++)
         {
-
             ParticleSystem.SpawnParticle<AfterDustParticleRendererGlowy>(
                 ParticleID.Glowy,
                 player.Center + new Vector2(Main.rand.NextFloat(-player.width / 2f, player.width / 2f), 16),

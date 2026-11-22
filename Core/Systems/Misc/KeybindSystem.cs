@@ -2,14 +2,14 @@
 
 public class KeybindSystem : ModSystem
 {
-    public static ModKeybind CrimsonSacrifice;
+    public static ModKeybind ArmorAbility;
     public static ModKeybind CycleSpellsForward;
     public static ModKeybind CycleSpellsBackward;
     public static ModKeybind InspectItem;
 
     public override void Load()
     {
-        CrimsonSacrifice = KeybindLoader.RegisterKeybind(Mod, "CrimsonSacrifice", "U");
+        ArmorAbility = KeybindLoader.RegisterKeybind(Mod, "ArmorAbility", "U");
         CycleSpellsForward = KeybindLoader.RegisterKeybind(Mod, "CycleSpellsForward", "H");
         CycleSpellsBackward = KeybindLoader.RegisterKeybind(Mod, "CycleSpellsBackward", "G");
         InspectItem = KeybindLoader.RegisterKeybind(Mod, "Inspect", "LeftShift");
@@ -17,7 +17,7 @@ public class KeybindSystem : ModSystem
 
     public override void Unload()
     {
-        CrimsonSacrifice = null;
+        ArmorAbility = null;
         CycleSpellsForward = null;
         CycleSpellsBackward = null;
         InspectItem = null;

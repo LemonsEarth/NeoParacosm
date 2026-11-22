@@ -1,13 +1,14 @@
 global using Microsoft.Xna.Framework;
 global using System;
 global using Terraria;
+global using Terraria.GameContent;
 global using Terraria.ID;
 global using Terraria.ModLoader;
 global using ReLogic.Content;
 global using NeoParacosm.Common.Utils;
 global using static Terraria.ModLoader.ModContent;
 
-using Microsoft.Xna.Framework.Graphics;
+global using Microsoft.Xna.Framework.Graphics;
 using Terraria.Graphics.Effects;
 using Terraria.Graphics.Shaders;
 using NeoParacosm.Core.CustomSkies.Biome;

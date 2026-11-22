@@ -3071,7 +3071,9 @@ MartianPowerHelm: {
 	SetBonus:
 		'''
 		Increases maximum number of minions and sentries by 2
-		While mounted, increases ranged and summon damage by 20% and ranged critical strike chance by 10%
+		Press the "Armor Ability" key to switch between Offensive and Defensive modes
+		In Offensive Mode, 2 drones will follow you around and attack nearby enemies
+		In Defensive Mode, generate a shield over time that greatly reduces incoming damage once
 		'''
 	DisplayName: Martian Power Helm
 	Tooltip:
