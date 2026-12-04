@@ -1,4 +1,4 @@
-<Project Sdk="Tomat.Terraria.ModLoader.Sdk/2.1.2">
+<Project Sdk="Tomat.Terraria.ModLoader.Sdk/2.1.3">
 
 	<!-- Import tModLoader mod properties -->
 	<Import Project="..\tModLoader.targets" />
@@ -8,9 +8,6 @@
     	<Nullable>disable</Nullable>
     	<TargetFramework>net8.0</TargetFramework>
     </PropertyGroup>
-	<PropertyGroup>
-    <TmlBuildBootstrapFeatures>tomat.enablemod;lolxd87.splashskip;tomat.assethotreloading</TmlBuildBootstrapFeatures>
-</PropertyGroup>
 	<ItemGroup>
 	  <Reference Include="StructureHelper">
 	    <HintPath>lib\StructureHelper.dll</HintPath>
