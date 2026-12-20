@@ -24,6 +24,11 @@ public static partial class LemonUtils
         return npc.life > 0;
     }
 
+    public static Point GetCenterTile(this NPC npc)
+    {
+        return npc.Center.ToTileCoordinates();
+    }
+
     public static void StandardAnimation(this NPC NPC, int frameDuration, int frameHeight, int maxFrame = -1)
     {
         if (maxFrame == -1) maxFrame = Main.npcFrameCount[NPC.type];
