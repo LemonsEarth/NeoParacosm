@@ -1,5 +1,4 @@
 ﻿using NeoParacosm.Content.Items.BossSummons;
-using NeoParacosm.Core.Systems.Assets;
 using Terraria.Graphics.Effects;
 using Terraria.Graphics.Shaders;
 using static NeoParacosm.Core.Systems.Data.DarkCataclysmSystem;

@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.Systems.Particles;
+﻿using NeoParacosm.Core.Systems.Particles;
 
 namespace NeoParacosm.Content.Particles;
 

@@ -1,7 +1,4 @@
-﻿using Terraria.GameContent.Bestiary;
-using Terraria.Localization;
-
-namespace NeoParacosm.Core.Globals.GlobalDusts;
+﻿namespace NeoParacosm.Core.Globals.GlobalDusts;
 
 //shitpost
 /*public class NPGlobalDust : ModSystem

@@ -17,6 +17,7 @@ public class ParacosmSFX : ModSystem
     public static SoundStyle SwordDeflect { get; private set; }
     public static SoundStyle DragonRoar { get; private set; }
     public static SoundStyle DarkWhoosh { get; private set; }
+
     public override void Load()
     {
         UndertakerGunshot = new SoundStyle("NeoParacosm/Common/Assets/Audio/SFX/UndertakerGunshot");

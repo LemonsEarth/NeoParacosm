@@ -1,6 +1,4 @@
-﻿using NeoParacosm.Content.Items.Materials;
-using Terraria.Audio;
-using Terraria.DataStructures;
+﻿using Terraria.DataStructures;
 
 namespace NeoParacosm.Content.Items.Weapons.Ranged;
 

@@ -1,10 +1,8 @@
 ﻿using NeoParacosm.Content.Items.Armor.Ranged.Martian;
 using NeoParacosm.Content.Projectiles.EffectProjectiles;
-using NeoParacosm.Core.Systems.Assets;
 using NeoParacosm.Core.Systems.Particles;
 using NeoParacosm.Core.Systems.Particles.Renderers;
 using System.Collections.Generic;
-using Terraria.GameContent;
 using Terraria.Graphics.Shaders;
 
 namespace NeoParacosm.Content.Projectiles.Friendly.Special;

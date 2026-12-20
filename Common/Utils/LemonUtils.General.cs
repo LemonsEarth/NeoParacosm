@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Terraria.Utilities;
+﻿using Terraria.Utilities;
 
 namespace NeoParacosm.Common.Utils;
 

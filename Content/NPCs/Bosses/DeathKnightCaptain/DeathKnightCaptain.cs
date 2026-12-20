@@ -1,7 +1,6 @@
 ﻿using NeoParacosm.Content.Dusts;
 using NeoParacosm.Content.Projectiles.Hostile.Death;
 using NeoParacosm.Content.Projectiles.Hostile.Death.DeathKnightCaptain;
-using NeoParacosm.Core.Systems.Assets;
 using System.Linq;
 using Terraria.Audio;
 using static Microsoft.Xna.Framework.MathHelper;

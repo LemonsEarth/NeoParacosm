@@ -1,10 +1,8 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Common.Utils.Prim;
+﻿using NeoParacosm.Common.Utils.Prim;
 using NeoParacosm.Content.Projectiles;
 using NeoParacosm.Content.Projectiles.Friendly.Melee;
-using NeoParacosm.Core.Players;
+using NeoParacosm.Core.Players.Mechanics;
 using System.Collections.Generic;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Items.Weapons.Melee;
 

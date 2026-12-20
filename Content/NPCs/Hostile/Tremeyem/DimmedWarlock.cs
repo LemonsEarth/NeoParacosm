@@ -1,7 +1,5 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Dusts;
+﻿using NeoParacosm.Content.Dusts;
 using NeoParacosm.Content.Projectiles.Hostile.Death;
-using NeoParacosm.Core.Systems.Assets;
 using System.IO;
 using Terraria.Audio;
 

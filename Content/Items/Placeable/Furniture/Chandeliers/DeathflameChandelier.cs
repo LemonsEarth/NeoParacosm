@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Placeable.Tiles.DeadForest;
+﻿using NeoParacosm.Content.Items.Placeable.Tiles.DeadForest;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.GameContent.Drawing;

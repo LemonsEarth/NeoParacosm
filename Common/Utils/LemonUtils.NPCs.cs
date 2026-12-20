@@ -1,7 +1,5 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.Globals.GlobalNPCs;
+﻿using NeoParacosm.Core.Globals.GlobalNPCs;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Common.Utils;
 

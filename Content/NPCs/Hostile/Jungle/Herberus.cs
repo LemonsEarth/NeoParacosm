@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Materials;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Items.Materials;
 using NeoParacosm.Core.Systems.Particles;
 using System.Collections.Generic;
 using System.IO;

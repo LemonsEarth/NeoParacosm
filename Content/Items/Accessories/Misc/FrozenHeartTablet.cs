@@ -1,5 +1,4 @@
-﻿using NeoParacosm.Content.Items.Accessories.Combat.Generic;
-using NeoParacosm.Content.Items.Materials;
+﻿using NeoParacosm.Content.Items.Materials;
 using NeoParacosm.Content.Items.Weapons.Magic.Spells;
 using NeoParacosm.Content.Projectiles.Friendly.Magic;
 using Terraria.Localization;

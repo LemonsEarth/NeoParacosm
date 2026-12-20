@@ -1,7 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Common.Utils.Prim;
-using NeoParacosm.Core.Systems.Assets;
-using NeoParacosm.Core.Systems.Drawing;
+﻿using NeoParacosm.Core.Systems.Drawing;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.Graphics.Shaders;

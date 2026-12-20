@@ -1,17 +1,10 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Weapons.Magic.Spells;
-using NeoParacosm.Content.Projectiles.EffectProjectiles;
-using NeoParacosm.Content.Projectiles.Friendly.Special;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Projectiles.Friendly.Special;
 using NeoParacosm.Core.Systems.Misc;
 using NeoParacosm.Core.Systems.Particles;
 using NeoParacosm.Core.Systems.Particles.Renderers;
 using Terraria.Audio;
-using Terraria.DataStructures;
-using Terraria.GameContent;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.GameInput;
-using Terraria.Graphics.Shaders;
 using Terraria.Localization;
 
 namespace NeoParacosm.Content.Items.Armor.Ranged.Martian;

@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.UI.ResearcherUI.Ascension;
+﻿using NeoParacosm.Core.UI.ResearcherUI.Ascension;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.GameContent.UI.Elements;

@@ -1,9 +1,7 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Hostile.Misc;
+﻿using NeoParacosm.Content.Projectiles.Hostile.Misc;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
 
 namespace NeoParacosm.Content.NPCs.Hostile.Underground;

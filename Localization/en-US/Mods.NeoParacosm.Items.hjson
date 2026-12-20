@@ -3104,3 +3104,139 @@ MartianPowerArmor: {
 		Increases maximum number of minions and sentries by {2}
 		'''
 }
+
+AntidoteNeedle: {
+	DisplayName: Antidote
+	Tooltip:
+		'''
+		Temporarily protects you from the infection
+		Duration tripled if Plantera has been defeated
+		'''
+}
+
+SimpleGoldenKey: {
+	DisplayName: Simple Golden Key
+	Tooltip: Can be used to open simple chests
+}
+
+SimpleGoldenChest: {
+	DisplayName: Simple Golden Chest
+	Tooltip: ""
+}
+
+SimpleIceChest: {
+	DisplayName: Simple Ice Chest
+	Tooltip: ""
+}
+
+LifeEssence: {
+	DisplayName: Life Essence
+	Tooltip: Reduces your curse level by 1
+}
+
+LootToken: {
+	DisplayName: Loot Token
+	Tooltip: Right click to obtain a starting item
+}
+
+UndeadAmulet: {
+	DisplayName: Undead Amulet
+	Tooltip:
+		'''
+		Prevents your curse level from rising upon death
+		Grants immunity to the Shadow Candle Debuff
+		'''
+}
+
+BasicFishingLicense: {
+	DisplayName: Basic Fishing License
+	Tooltip: Increases your maximum fishing power to 5%
+}
+
+AdvancedFishingLicense: {
+	DisplayName: Advanced Fishing License
+	Tooltip: ""
+}
+
+DukesFishingLicense: {
+	DisplayName: Dukes Fishing License
+	Tooltip: ""
+}
+
+IntermediateFishingLicense: {
+	DisplayName: Intermediate Fishing License
+	Tooltip: ""
+}
+
+MasterFishingLicense: {
+	DisplayName: Master Fishing License
+	Tooltip: ""
+}
+
+Thermometer: {
+	DisplayName: Thermometer
+	Tooltip: Displays your current temperature in Terrys
+}
+
+FireStone: {
+	DisplayName: Fire Stone
+	Tooltip:
+		'''
+		Melee attacks inflict On Fire!
+		Makes you warmer
+		'''
+}
+
+FrostStone: {
+	DisplayName: Frost Stone
+	Tooltip:
+		'''
+		Melee attacks inflict Frostburn
+		Makes you colder
+		'''
+}
+
+TheRock: {
+	DisplayName: The Rock
+	Tooltip: The one and only, all purpose rock.
+}
+
+PocketCalendar: {
+	DisplayName: Pocket Calendar
+	Tooltip: Displays day count and season
+}
+
+InventoryPouch: {
+	DisplayName: Inventory Pouch
+	Tooltip: Increases inventory capacity up to 10 times
+}
+
+InventoryLockIcon1: {
+	DisplayName: Slot Locked
+	Tooltip: ""
+}
+
+InventoryLockIcon2: {
+	DisplayName: Slot Locked
+	Tooltip: ""
+}
+
+InventoryLockIcon3: {
+	DisplayName: Slot Locked
+	Tooltip: ""
+}
+
+EnergyCrystal: {
+	DisplayName: Energy Crystal
+	Tooltip: Permanently increases maximum stamina by 10
+}
+
+SimpleGoldenChestItem: {
+	DisplayName: Simple Golden Chest Item
+	Tooltip: ""
+}
+
+SimpleIceChestItem: {
+	DisplayName: Simple Ice Chest Item
+	Tooltip: ""
+}

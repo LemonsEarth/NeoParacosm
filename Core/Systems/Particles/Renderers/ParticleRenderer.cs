@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-
-namespace NeoParacosm.Core.Systems.Particles.Renderers;
+﻿namespace NeoParacosm.Core.Systems.Particles.Renderers;
 
 public abstract class ParticleRenderer : ModSystem
 {

@@ -1,7 +1,5 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using System.IO;
+﻿using System.IO;
 using Terraria.Audio;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Items.Weapons.Melee;
 

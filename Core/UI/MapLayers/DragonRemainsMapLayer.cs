@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.Systems.Assets;
-using NeoParacosm.Core.Systems.Data;
+﻿using NeoParacosm.Core.Systems.Data;
 using Terraria.DataStructures;
 using Terraria.Map;
 using Terraria.UI;

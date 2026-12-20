@@ -1,6 +1,4 @@
-﻿using NeoParacosm.Content.Dusts;
-using NeoParacosm.Content.Items.Armor.Ranged.Martian;
-using NeoParacosm.Content.Projectiles.Friendly.Ranged;
+﻿using NeoParacosm.Content.Items.Armor.Ranged.Martian;
 using NeoParacosm.Core.Systems.Particles;
 using NeoParacosm.Core.Systems.Particles.Renderers;
 using System.IO;

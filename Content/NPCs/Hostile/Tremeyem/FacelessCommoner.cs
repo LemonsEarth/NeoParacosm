@@ -1,8 +1,6 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Dusts;
+﻿using NeoParacosm.Content.Dusts;
 using System.IO;
 using Terraria.Audio;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.NPCs.Hostile.Tremeyem;
 

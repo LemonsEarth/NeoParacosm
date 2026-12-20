@@ -1,5 +1,3 @@
-using Microsoft.Xna.Framework.Graphics;
-
 namespace NeoParacosm.Core.Systems.Assets;
 
 public class ParacosmTextures : ModSystem

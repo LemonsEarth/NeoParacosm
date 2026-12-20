@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Materials;
+﻿using NeoParacosm.Content.Items.Materials;
 using Terraria.DataStructures;
 namespace NeoParacosm.Content.Items.Weapons.Ranged;
 

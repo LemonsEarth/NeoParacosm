@@ -1,8 +1,6 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.NPCs.Friendly.Quest.Researcher;
+﻿using NeoParacosm.Content.NPCs.Friendly.Quest.Researcher;
 using System.Linq;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Core.UI.ResearcherUI.Ascension;
 

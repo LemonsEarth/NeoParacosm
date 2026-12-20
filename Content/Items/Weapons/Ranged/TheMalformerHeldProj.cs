@@ -1,5 +1,4 @@
 ﻿using NeoParacosm.Content.Projectiles.Friendly.Ranged;
-using NeoParacosm.Core.Systems.Assets;
 using Terraria.Audio;
 
 namespace NeoParacosm.Content.Items.Weapons.Ranged;

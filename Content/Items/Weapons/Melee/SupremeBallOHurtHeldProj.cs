@@ -1,8 +1,5 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Friendly.Special;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Projectiles.Friendly.Special;
 using Terraria.Audio;
-using Terraria.GameContent;
 using Terraria.Graphics.Shaders;
 
 namespace NeoParacosm.Content.Items.Weapons.Melee;

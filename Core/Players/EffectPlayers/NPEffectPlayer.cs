@@ -9,7 +9,6 @@ public class NPEffectPlayer : ModPlayer
 
     public override void PostUpdate()
     {
-
         Timer++;
     }
 

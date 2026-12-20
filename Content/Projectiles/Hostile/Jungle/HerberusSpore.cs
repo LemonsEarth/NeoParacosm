@@ -1,6 +1,4 @@
-﻿using NeoParacosm.Core.Systems.Assets;
-
-namespace NeoParacosm.Content.Projectiles.Hostile.Jungle
+﻿namespace NeoParacosm.Content.Projectiles.Hostile.Jungle
 {
     public class HerberusSpore : ModProjectile
     {

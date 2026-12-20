@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Accessories.Combat.Summon;
+﻿using NeoParacosm.Content.Items.Accessories.Combat.Summon;
 using NeoParacosm.Content.Projectiles.Friendly.Magic;
 using System.Collections.Generic;
 

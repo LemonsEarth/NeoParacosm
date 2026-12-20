@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.Systems.Assets;
-using Terraria.Graphics.Effects;
+﻿using Terraria.Graphics.Effects;
 namespace NeoParacosm.Core.CustomSkies.Biome;
 
 public class DCDomainSky : CustomSky

@@ -1,7 +1,5 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles;
+﻿using NeoParacosm.Content.Projectiles;
 using NeoParacosm.Content.Projectiles.Friendly.Magic;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Items.Weapons.Melee;
 

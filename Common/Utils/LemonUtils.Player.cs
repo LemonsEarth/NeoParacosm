@@ -1,5 +1,6 @@
 ﻿using NeoParacosm.Content.Items.Weapons.Magic.Spells;
 using NeoParacosm.Core.Players;
+using NeoParacosm.Core.Players.Mechanics;
 
 namespace NeoParacosm.Common.Utils;
 
@@ -23,6 +24,21 @@ public static partial class LemonUtils
     public static NPPlayer NPPlayer(this Player player)
     {
         return player.GetModPlayer<NPPlayer>();
+    }
+
+    public static float GetStamina(this Player player)
+    {
+        return player.GetModPlayer<StaminaPlayer>().Stamina;
+    }
+
+    public static TemperaturePlayer TemperaturePlayer(this Player player)
+    {
+        return player.GetModPlayer<TemperaturePlayer>();
+    }
+
+    public static CurseLevelPlayer CurseLevelPlayer(this Player player)
+    {
+        return player.GetModPlayer<CurseLevelPlayer>();
     }
 
     public static void AddBuffWithStackingTime(this Player player, int buffType, int time, int maxTime = 99999999)
@@ -204,5 +220,20 @@ public static partial class LemonUtils
             player.manaRegenDelay = player.maxRegenDelay;
         }
         return res;
+    }
+
+    public static bool CheckHead(this Player player, int helmetItemType)
+    {
+        return player.armor[0].type == helmetItemType;
+    }
+
+    public static bool CheckBody(this Player player, int chestItemType)
+    {
+        return player.armor[1].type == chestItemType;
+    }
+
+    public static bool CheckLegs(this Player player, int bootsItemType)
+    {
+        return player.armor[2].type == bootsItemType;
     }
 }

@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.NPCs.Bosses.Deathbird;
+﻿using NeoParacosm.Content.NPCs.Bosses.Deathbird;
 using NeoParacosm.Content.NPCs.Bosses.Deathbird.DeathbirdMini;
 using NeoParacosm.Content.NPCs.Bosses.DeathKnightCaptain;
 using NeoParacosm.Core.Systems.Data;

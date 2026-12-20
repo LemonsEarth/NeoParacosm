@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-
-namespace NeoParacosm.Content.Projectiles.Friendly.Melee;
+﻿namespace NeoParacosm.Content.Projectiles.Friendly.Melee;
 
 public class HorizonProj : ModProjectile
 {

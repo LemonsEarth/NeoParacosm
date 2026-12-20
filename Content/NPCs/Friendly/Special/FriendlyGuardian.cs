@@ -1,6 +1,4 @@
-﻿
-using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Friendly.Special;
+﻿using NeoParacosm.Content.Projectiles.Friendly.Special;
 
 namespace NeoParacosm.Content.NPCs.Friendly.Special;
 

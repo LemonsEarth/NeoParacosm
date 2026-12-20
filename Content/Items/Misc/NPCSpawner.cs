@@ -1,8 +1,6 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 using Terraria.ModLoader.IO;
 
 namespace NeoParacosm.Content.Items.Misc;

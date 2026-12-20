@@ -1,8 +1,6 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Biomes.DeadForest;
+﻿using NeoParacosm.Content.Biomes.DeadForest;
 using NeoParacosm.Content.Buffs.Debuffs;
 using NeoParacosm.Content.Projectiles.Hostile.Death;
-using NeoParacosm.Core.Systems.Assets;
 using NeoParacosm.Core.Systems.Data;
 using NeoParacosm.Core.Systems.Particles;
 using System.Collections.Generic;

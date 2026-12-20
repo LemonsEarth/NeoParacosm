@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-
-namespace NeoParacosm.Content.Items;
+﻿namespace NeoParacosm.Content.Items;
 
 public abstract class AscendedGlowItem : ModItem
 {

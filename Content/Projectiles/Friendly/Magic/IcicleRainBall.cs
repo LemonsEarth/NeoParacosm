@@ -1,5 +1,4 @@
 ﻿using NeoParacosm.Content.Items.Weapons.Magic.Spells;
-using NeoParacosm.Core.Systems.Assets;
 using Terraria.Audio;
 
 namespace NeoParacosm.Content.Projectiles.Friendly.Magic;

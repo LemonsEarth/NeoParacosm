@@ -1,7 +1,5 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Friendly.Magic;
+﻿using NeoParacosm.Content.Projectiles.Friendly.Magic;
 using Terraria.Audio;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Items.Weapons.Magic;
 

@@ -1,9 +1,7 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.Systems.Drawing;
+﻿using NeoParacosm.Core.Systems.Drawing;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Common.Utils;
 

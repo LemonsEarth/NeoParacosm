@@ -1,8 +1,6 @@
-﻿using NeoParacosm.Core.Systems.Assets;
-using NeoParacosm.Core.Systems.Particles;
+﻿using NeoParacosm.Core.Systems.Particles;
 using NeoParacosm.Core.Systems.Particles.Renderers;
 using Terraria.Audio;
-using static Terraria.GameContent.Animations.Actions.Sprites;
 
 namespace NeoParacosm.Content.Projectiles.Friendly.Magic
 {

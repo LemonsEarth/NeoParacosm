@@ -1,6 +1,4 @@
-﻿using NeoParacosm.Common.RecipeGroups;
-using NeoParacosm.Content.Items.Materials;
-using Terraria.GameContent.ItemDropRules;
+﻿using NeoParacosm.Content.Items.Materials;
 using Terraria.Localization;
 
 namespace NeoParacosm.Content.Items.Accessories.Combat.Magic;

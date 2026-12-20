@@ -1,6 +1,5 @@
 ﻿using Terraria.DataStructures;
 using Terraria.Audio;
-using NeoParacosm.Core.Systems.Assets;
 using Terraria.GameContent.ItemDropRules;
 
 namespace NeoParacosm.Content.Items.Weapons.Melee;

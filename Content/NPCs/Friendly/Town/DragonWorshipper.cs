@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Accessories.Combat.Defensive;
+﻿using NeoParacosm.Content.Items.Accessories.Combat.Defensive;
 using NeoParacosm.Content.Items.Accessories.Combat.Generic;
 using NeoParacosm.Content.Items.Accessories.Combat.Magic;
 using NeoParacosm.Content.Items.Currencies;
@@ -9,7 +8,6 @@ using NeoParacosm.Core.Systems.Data;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.Personalities;
 using Terraria.Localization;

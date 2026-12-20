@@ -2,3 +2,13 @@ DepthStone: {
 	DisplayName: Depth Stone
 	Tooltip: ""
 }
+
+SimpleGoldenChest: {
+	MapEntry0: Mods.NeoParacosm.Tiles.SimpleGoldenChest.MapEntry0
+	MapEntry1: Mods.NeoParacosm.Tiles.SimpleGoldenChest.MapEntry1
+}
+
+SimpleIceChest: {
+	MapEntry0: Mods.NeoParacosm.Tiles.SimpleIceChest.MapEntry0
+	MapEntry1: Mods.NeoParacosm.Tiles.SimpleIceChest.MapEntry1
+}

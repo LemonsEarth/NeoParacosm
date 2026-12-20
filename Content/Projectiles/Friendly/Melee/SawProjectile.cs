@@ -1,7 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Terraria.GameContent;
-
-namespace NeoParacosm.Content.Projectiles.Friendly.Melee;
+﻿namespace NeoParacosm.Content.Projectiles.Friendly.Melee;
 
 public class SawProjectile : ModProjectile
 {

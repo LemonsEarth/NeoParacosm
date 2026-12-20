@@ -2,7 +2,6 @@
 using NeoParacosm.Content.Items.Weapons.Magic.Spells;
 using NeoParacosm.Content.Dusts;
 using Terraria.Audio;
-using NeoParacosm.Core.Systems.Assets;
 
 namespace NeoParacosm.Content.Items.Weapons.Melee;
 

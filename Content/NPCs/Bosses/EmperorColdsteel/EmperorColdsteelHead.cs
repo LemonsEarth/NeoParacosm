@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Hostile.Ice.EmperorColdsteel;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Projectiles.Hostile.Ice.EmperorColdsteel;
 using System.Collections.Generic;
 using System.IO;
 using Terraria.Audio;

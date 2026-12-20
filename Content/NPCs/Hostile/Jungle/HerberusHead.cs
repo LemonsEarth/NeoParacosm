@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Hostile.Jungle;
+﻿using NeoParacosm.Content.Projectiles.Hostile.Jungle;
 using Terraria.Audio;
 
 namespace NeoParacosm.Content.NPCs.Hostile.Jungle;

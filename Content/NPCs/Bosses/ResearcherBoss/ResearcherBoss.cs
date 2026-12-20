@@ -1,12 +1,9 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Hostile.Researcher;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Projectiles.Hostile.Researcher;
 using NeoParacosm.Core.Systems.Data;
 using NeoParacosm.Core.UI.ResearcherUI.Boss;
 using NeoParacosm.Core.UI;
 using System.Collections.Generic;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
 using Terraria.Graphics.Shaders;
 using NeoParacosm.Content.Projectiles.EffectProjectiles;

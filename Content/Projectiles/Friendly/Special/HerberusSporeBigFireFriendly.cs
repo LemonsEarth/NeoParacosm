@@ -1,5 +1,4 @@
-﻿using NeoParacosm.Core.Systems.Assets;
-using NeoParacosm.Core.Systems.Particles;
+﻿using NeoParacosm.Core.Systems.Particles;
 
 namespace NeoParacosm.Content.Projectiles.Friendly.Special;
 

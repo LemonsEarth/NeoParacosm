@@ -1,10 +1,7 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.EffectProjectiles;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Projectiles.EffectProjectiles;
 using NeoParacosm.Core.Systems.Particles;
 using NeoParacosm.Core.UI;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 using Terraria.Graphics.CameraModifiers;
 using Terraria.UI.Chat;
 

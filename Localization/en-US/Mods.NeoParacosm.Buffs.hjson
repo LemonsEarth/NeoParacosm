@@ -262,3 +262,71 @@ StarSpeedBuff: {
 	DisplayName: Star Speed
 	Description: Increased movement speed
 }
+
+InfectedCorrupt: {
+	DisplayName: Infected
+	Description: The world is getting darker...
+	DeathMessage: "{0} was infected."
+}
+
+InfectedCrimson: {
+	DisplayName: Infected
+	Description: You are bleeding from every pore...
+	DeathMessage: "{0} was infected."
+}
+
+AntidoteBuff: {
+	DisplayName: Antidote
+	Description: You're safe, for now...
+}
+
+FearDebuff: {
+	DisplayName: Fear Debuff
+	Description: You can't help but run away from what's in front of you...
+}
+
+CurseDebuff: {
+	DisplayName: Curse of the Undying
+	Description:
+		'''
+		Breaking the rules of life has consequences...
+		Curse level: {0}
+		'''
+}
+
+Weight: {
+	DisplayName: Weight
+	Description: You are heavy!
+}
+
+Overdosed: {
+	DisplayName: Overdosed on Buffs
+	Description: Do you have a prescription for those?
+}
+
+ColdDebuff: {
+	DisplayName: Cold
+	Description: You are feeling numb...
+}
+
+SuperColdDebuff: {
+	DisplayName: Super Cold Debuff
+	Description: You are feeling numb...
+	DeathMessage: "{0}'s mind froze."
+}
+
+HotDebuff: {
+	DisplayName: Hot Debuff
+	Description: You feel like you're melting...
+}
+
+SuperHotDebuff: {
+	DisplayName: Super Hot Debuff
+	Description: You feel like you're melting...
+	DeathMessage: "{0}'s soul burned."
+}
+
+UndeadPact: {
+	DisplayName: Undead Pact
+	Description: Mods.NeoParacosm.Buffs.UndeadPact.Description
+}

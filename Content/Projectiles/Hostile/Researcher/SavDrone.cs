@@ -1,8 +1,5 @@
-﻿
-using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Hostile.Death.Deathbird;
+﻿using NeoParacosm.Content.Projectiles.Hostile.Death.Deathbird;
 using Terraria.Audio;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Projectiles.Hostile.Researcher;
 

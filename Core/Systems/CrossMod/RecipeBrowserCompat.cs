@@ -1,4 +1,3 @@
-using Microsoft.Xna.Framework.Graphics;
 using NeoParacosm.Content.Items.Weapons.Magic.Spells;
 using NeoParacosm.Content.Items.Weapons.Magic.Spells.Catalysts;
 

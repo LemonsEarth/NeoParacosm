@@ -1,7 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles.Friendly.Magic;
-using NeoParacosm.Core.Systems.Assets;
-using Terraria.GameContent;
+﻿using NeoParacosm.Content.Projectiles.Friendly.Magic;
 using Terraria.Graphics.Shaders;
 
 namespace NeoParacosm.Content.Items.Weapons.Magic;

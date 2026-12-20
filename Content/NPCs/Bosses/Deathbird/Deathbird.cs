@@ -2,7 +2,6 @@
 using NeoParacosm.Content.NPCs.Hostile.Minions;
 using NeoParacosm.Content.Projectiles.Hostile.Death.Deathbird;
 using NeoParacosm.Content.Projectiles.Hostile.Misc;
-using NeoParacosm.Core.Systems.Assets;
 using System.Linq;
 using Terraria.Audio;
 using Terraria.Graphics.CameraModifiers;

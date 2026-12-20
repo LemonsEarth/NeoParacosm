@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Microsoft.Xna.Framework.Input;
+﻿using Microsoft.Xna.Framework.Input;
 using NeoParacosm.Core.Systems.Expeditions;
 using SubworldLibrary;
 using Terraria.GameContent.UI.Elements;

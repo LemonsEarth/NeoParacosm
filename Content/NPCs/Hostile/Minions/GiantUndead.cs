@@ -1,9 +1,7 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.NPCs.Bosses.Deathbird;
+﻿using NeoParacosm.Content.NPCs.Bosses.Deathbird;
 using NeoParacosm.Content.Projectiles.Hostile.Death.Deathbird;
 using System.IO;
 using Terraria.Audio;
-using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
 

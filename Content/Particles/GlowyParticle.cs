@@ -1,9 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.Systems.Assets;
-using NeoParacosm.Core.Systems.Particles;
-using NeoParacosm.Core.Systems.Particles.Renderers;
-using System.Threading;
-using Terraria.Graphics.Shaders;
+﻿using NeoParacosm.Core.Systems.Particles;
 
 namespace NeoParacosm.Content.Particles;
 

@@ -1,5 +1,4 @@
-﻿using NeoParacosm.Core.Systems.Assets;
-using System.Linq;
+﻿using System.Linq;
 
 namespace NeoParacosm.Content.Projectiles.Friendly.Magic;
 

@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Dusts;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Dusts;
 using System.IO;
 using Terraria.Audio;
 

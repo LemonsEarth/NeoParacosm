@@ -1,6 +1,5 @@
 ﻿using NeoParacosm.Content.Buffs.GoodBuffs;
 using NeoParacosm.Content.Dusts;
-using NeoParacosm.Core.Systems.Assets;
 using Terraria.Audio;
 using Terraria.GameContent.ItemDropRules;
 

@@ -1,7 +1,5 @@
 ﻿using NeoParacosm.Content.Projectiles.Friendly.Magic;
 using Terraria.Audio;
-using Terraria.GameContent.ItemDropRules;
-using Terraria.ModLoader.Utilities;
 
 namespace NeoParacosm.Content.Items.Weapons.Magic.Spells.Ice;
 

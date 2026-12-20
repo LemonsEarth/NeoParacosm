@@ -1,7 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Terraria.GameContent;
-
-namespace NeoParacosm.Content.Projectiles.Hostile.Evil.DreadlordProjectiles;
+﻿namespace NeoParacosm.Content.Projectiles.Hostile.Evil.DreadlordProjectiles;
 
 public class TinyMeatball : ModProjectile
 {

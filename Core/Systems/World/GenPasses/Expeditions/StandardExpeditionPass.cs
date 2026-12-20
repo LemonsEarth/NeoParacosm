@@ -3,10 +3,8 @@ using NeoParacosm.Core.Systems.World.TerrainTypes.Mountains;
 using NeoParacosm.Core.Systems.World.TerrainTypes.SurfaceTerrain;
 using SubworldLibrary;
 using System.Linq;
-using Terraria.GameContent.Generation;
 using Terraria.IO;
 using Terraria.WorldBuilding;
-using static tModPorter.ProgressUpdate;
 
 namespace NeoParacosm.Core.Systems.World.GenPasses.Expeditions;
 

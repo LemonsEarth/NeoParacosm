@@ -1,5 +1,4 @@
 ﻿using Terraria.DataStructures;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Gores;
 

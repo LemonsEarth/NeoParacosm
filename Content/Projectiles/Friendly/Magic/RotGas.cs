@@ -1,9 +1,6 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Buffs.Debuffs;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Buffs.Debuffs;
 using NeoParacosm.Core.Systems.Drawing;
 using System.Collections.Generic;
-using Terraria.GameContent;
 using Terraria.Graphics.Shaders;
 
 namespace NeoParacosm.Content.Projectiles.Friendly.Magic;

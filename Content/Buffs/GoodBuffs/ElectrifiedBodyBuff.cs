@@ -1,7 +1,6 @@
 ﻿using NeoParacosm.Content.Dusts;
 using NeoParacosm.Content.Items.Weapons.Magic.Spells;
 using NeoParacosm.Core.Players;
-using NeoParacosm.Core.Systems.Assets;
 using Terraria.Audio;
 
 namespace NeoParacosm.Content.Buffs.GoodBuffs;

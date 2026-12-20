@@ -1,6 +1,4 @@
-﻿using NeoParacosm.Core.Systems.Assets;
-
-namespace NeoParacosm.Content.Projectiles.Friendly.Magic;
+﻿namespace NeoParacosm.Content.Projectiles.Friendly.Magic;
 
 public class WaterWhip : ModProjectile
 {

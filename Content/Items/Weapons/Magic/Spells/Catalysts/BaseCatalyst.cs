@@ -1,4 +1,4 @@
-﻿using NeoParacosm.Core.Players;
+﻿using NeoParacosm.Core.Players.Mechanics;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.Localization;

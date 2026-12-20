@@ -1,7 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Terraria.GameContent;
-
-namespace NeoParacosm.Content.Items.Placeable.Tiles.DeadForest;
+﻿namespace NeoParacosm.Content.Items.Placeable.Tiles.DeadForest;
 
 public class DeadTree : ModTree
 {

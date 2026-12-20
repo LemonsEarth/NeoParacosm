@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Terraria.DataStructures;
-using Terraria.GameContent;
+﻿using Terraria.DataStructures;
 namespace NeoParacosm.Content.Items.Weapons.Ranged;
 
 public class CreminiCremator : ModItem

@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Dusts;
-using Terraria.GameContent;
+﻿using NeoParacosm.Content.Dusts;
 
 namespace NeoParacosm.Content.Items.Weapons.Melee;
 

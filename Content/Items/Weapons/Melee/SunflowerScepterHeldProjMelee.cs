@@ -1,7 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Terraria.GameContent;
-
-namespace NeoParacosm.Content.Items.Weapons.Melee;
+﻿namespace NeoParacosm.Content.Items.Weapons.Melee;
 
 public class SunflowerScepterHeldProjMelee : ModProjectile
 {

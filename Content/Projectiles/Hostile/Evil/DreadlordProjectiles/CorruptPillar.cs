@@ -1,10 +1,8 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Gores;
+﻿using NeoParacosm.Content.Gores;
 using NeoParacosm.Core.Players;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.DataStructures;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Projectiles.Hostile.Evil.DreadlordProjectiles;
 

@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Weapons.Ranged;
-using NeoParacosm.Core.Systems.Assets;
+﻿using NeoParacosm.Content.Items.Weapons.Ranged;
 using NeoParacosm.Core.Systems.Drawing;
 using System.Collections.Generic;
 using Terraria.Audio;

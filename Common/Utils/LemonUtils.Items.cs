@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Weapons.Magic.Spells;
-using Terraria.GameContent;
+﻿using NeoParacosm.Content.Items.Weapons.Magic.Spells;
 using Terraria.Localization;
 
 namespace NeoParacosm.Common.Utils;

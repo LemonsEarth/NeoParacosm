@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Projectiles;
+﻿using NeoParacosm.Content.Projectiles;
 using System.Collections.Generic;
 using Terraria.Graphics.Shaders;
 

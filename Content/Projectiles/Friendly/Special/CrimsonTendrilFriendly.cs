@@ -1,9 +1,7 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Items.Accessories.Combat.Generic;
+﻿using NeoParacosm.Content.Items.Accessories.Combat.Generic;
 using System.Collections.Generic;
 using System.IO;
 using Terraria.Audio;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.Projectiles.Friendly.Special;
 

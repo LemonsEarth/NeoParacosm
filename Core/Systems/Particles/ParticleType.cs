@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-
-namespace NeoParacosm.Core.Systems.Particles;
+﻿namespace NeoParacosm.Core.Systems.Particles;
 
 public abstract class ParticleType : ILoadable
 {

@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Common.Utils.Prim;
+﻿using NeoParacosm.Common.Utils.Prim;
 
 namespace NeoParacosm.Content.Projectiles;
 

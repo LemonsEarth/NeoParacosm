@@ -1,7 +1,5 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Content.Dusts;
+﻿using NeoParacosm.Content.Dusts;
 using Terraria.Audio;
-using Terraria.GameContent;
 
 namespace NeoParacosm.Content.NPCs.Bosses.DeathKnightCaptain;
 

@@ -1,5 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using Terraria.Audio;
+﻿using Terraria.Audio;
 
 namespace NeoParacosm.Content.Projectiles.Hostile.Ice.EmperorColdsteel;
 

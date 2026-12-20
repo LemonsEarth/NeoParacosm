@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-using NeoParacosm.Core.Players;
-using Terraria.GameContent;
+﻿using NeoParacosm.Core.Players.Mechanics;
 
 namespace NeoParacosm.Content.Projectiles.EffectProjectiles;
 

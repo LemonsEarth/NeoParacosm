@@ -1,6 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
-
-namespace NeoParacosm.Content.Dusts;
+﻿namespace NeoParacosm.Content.Dusts;
 
 public class StarryDust : ModDust
 {
