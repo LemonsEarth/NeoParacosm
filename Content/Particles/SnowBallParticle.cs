@@ -33,10 +33,9 @@ public class SnowBallParticle : ParticleType
     void Collision(ref Particle particle)
     {
         Point tileCoords = particle.position.ToTileCoordinates();
-        tileCoords.Y -= 0;
+        Tile tile = Framing.GetTileSafely(tileCoords);
         if (WorldGen.SolidTile(tileCoords.X, tileCoords.Y))
         {
-            Tile tile = Framing.GetTileSafely(tileCoords);
             /*ParticleSystem.SpawnParticle(
                 ParticleID.Glowy,
                 tileCoords.ToWorldCoordinates(),
@@ -65,7 +64,7 @@ public class SnowBallParticle : ParticleType
                 }
             }
 
-            WorldGen.PlaceTile(tileCoords.X, tileCoords.Y - 1, TileType<WinterSnowBlock>());
+            WorldGen.PlaceTile(tileCoords.X, tileCoords.Y - 1, TileType<WinterSnowBlock>(), true);
 
             bool prev = TileID.Sets.CanBeClearedDuringOreRunner[TileID.Grass];
             TileID.Sets.CanBeClearedDuringOreRunner[TileID.Grass] = true;
@@ -74,6 +73,20 @@ public class SnowBallParticle : ParticleType
             TileID.Sets.CanBeClearedDuringOreRunner[TileID.Grass] = prev;
 
             Kill(ref particle);
+        }
+        else
+        {
+            if (tile.LiquidAmount > 0)
+            {
+                switch (tile.LiquidType)
+                {
+                    case LiquidID.Water:
+                        WorldGen.PlaceTile(tileCoords.X, tileCoords.Y, TileID.BreakableIce, true);
+
+                        break;
+                }
+                Kill(ref particle);
+            }
         }
     }
 

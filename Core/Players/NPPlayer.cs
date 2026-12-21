@@ -1,4 +1,5 @@
-﻿using NeoParacosm.Content.NPCs.Friendly.Quest.Researcher;
+﻿using NeoParacosm.Content.Items.Placeable.Tiles.Ice;
+using NeoParacosm.Content.NPCs.Friendly.Quest.Researcher;
 using NeoParacosm.Content.Projectiles.Hostile.Death;
 using NeoParacosm.Content.Projectiles.Hostile.Evil.DreadlordProjectiles;
 using NeoParacosm.Core.UI.ResearcherUI.Ascension;
@@ -65,7 +66,6 @@ public class NPPlayer : ModPlayer
 
     public override void PreUpdateMovement()
     {
-
         //Player.potionDelay = 0;
         //ResearcherQuest.Progress = ResearcherQuest.ProgressState.DownedPlantera;
         //Main.NewText("hhhh");

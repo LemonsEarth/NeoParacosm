@@ -100,6 +100,7 @@ public class EquinoxMoon : ModProjectile
                     }
 
                     LemonUtils.QuickPulse(Projectile, Projectile.Center, 2f, 10f, 5f, Color.Gold);
+                    sun.Kill();
                 }
                 else
                 {

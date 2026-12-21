@@ -10,7 +10,7 @@ public class EarlyWinter : Season
 
     public override void Update()
     {
-        int chance = (3 / LemonUtils.GetWorldSize()) + 1;
+        int chance = (20 / LemonUtils.GetWorldSize()) + 1;
         if (Main.rand.NextBool(chance))
         {
             int amount = 2;
@@ -32,27 +32,6 @@ public class EarlyWinter : Season
                     Main.rand.NextFloat(1f, 2f)
                     );
             }
-            /*Projectile.NewProjectileDirect(
-                new EntitySource_Misc("EarlyWinterSnowball"),
-                randPos,
-                Vector2.Zero,
-                ProjectileType<FallingSnowball>(),
-                10,
-                5f
-                );*/
         }
-
-        /*if ((int)Main.timeForVisualEffects % 180 == 0)
-        {
-
-        ParticleSystem.SpawnParticle<AfterDustParticleRendererForSnowballs>(
-                ParticleID.SnowBall,
-                Main.MouseWorld,
-                new Vector2(0, Main.rand.Next(2, 5)),
-                Color.White,
-                1f,
-                Main.rand.NextFloat(1f, 2f)
-                );
-        }*/
     }
 }

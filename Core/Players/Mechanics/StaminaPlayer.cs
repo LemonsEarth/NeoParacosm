@@ -199,7 +199,7 @@ public class StaminaPlayer : ModPlayer
     }
 }
 
-public class StaminaConsumingItem : GlobalItem
+public class StaminaConsumingItem : TerrorItem
 {
     public static int GetStaminaCost(Item item)
     {

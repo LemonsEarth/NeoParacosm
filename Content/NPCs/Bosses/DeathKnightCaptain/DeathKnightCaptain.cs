@@ -345,7 +345,9 @@ public partial class DeathKnightCaptain : ModNPC
 
                 break;
             case 60:
-                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGroan);
+                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGroan with { MaxInstances = 3 }, NPC.Center);
+                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGroan with { MaxInstances = 3 }, NPC.Center);
+                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGroan with { MaxInstances = 3 }, NPC.Center);
                 SetFrame(Tired2);
                 break;
             case < 240:
@@ -802,7 +804,8 @@ public partial class DeathKnightCaptain : ModNPC
                 targetPosition = player.Center + new Vector2(AttackCount * 500, 0);
                 NPC.Center = targetPosition;
                 TeleportEffect(12, 8, 8);
-                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.2f, 0.2f) }, NPC.Center);
+                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.2f, 0.2f), MaxInstances = 3 }, NPC.Center);
+                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.2f, 0.2f), MaxInstances = 3 }, NPC.Center);
                 LemonUtils.DustLine(NPC.Center, player.Center + new Vector2(AttackCount * 500, 0), DustType<FireDust>(), 5, 0.75f, Color.Black);
                 SetFrame(Crouching1);
                 //SoundEngine.PlaySound(SoundID.NPCDeath10 with { PitchRange = (-1f, -0.8f), MaxInstances = 2}, NPC.Center);
@@ -963,7 +966,9 @@ public partial class DeathKnightCaptain : ModNPC
                 }
                 NPC.netUpdate = true;
                 TeleportEffect(8, 6, 6);
-                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.2f, 0.2f) }, NPC.Center);
+                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.2f, 0.2f), MaxInstances = 3 }, NPC.Center);
+                SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.2f, 0.2f), MaxInstances = 3 }, NPC.Center);
+
                 if (LemonUtils.NotClient())
                 {
                     LemonUtils.QuickPulse(NPC, NPC.Center, 2f, 8f, 5f, Color.Gold, NPC);
@@ -979,6 +984,8 @@ public partial class DeathKnightCaptain : ModNPC
                 if (AttackTimer % interval == 0)
                 {
                     NPC.velocity = NPC.DirectionTo(player.Center) * 40;
+                    SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.4f, -0.2f), MaxInstances = 1, SoundLimitBehavior = SoundLimitBehavior.ReplaceOldest }, NPC.Center);
+                    SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.4f, -0.2f), MaxInstances = 1, SoundLimitBehavior = SoundLimitBehavior.ReplaceOldest }, NPC.Center);
                     LookTowards(player.Center);
                     if (LemonUtils.NotClient())
                     {
@@ -1026,6 +1033,7 @@ public partial class DeathKnightCaptain : ModNPC
                         LookTowards(targetPosition2);
                         Spawn_SmallLightningBurst(100, 140);
                     }
+
                 }
                 break;
             case 0:
@@ -1084,6 +1092,8 @@ public partial class DeathKnightCaptain : ModNPC
                 break;
             case 60:
                 SetFrame(ArmFrontNormal2);
+                //SoundEngine.PlaySound(ParacosmSFX.DeathKnightGrunt with { PitchRange = (-0.2f, 0.2f), MaxInstances = 3 }, NPC.Center);
+
                 targetPosition2 = NPC.Top.DirectionTo(player.Center);
                 if (LemonUtils.NotClient())
                 {

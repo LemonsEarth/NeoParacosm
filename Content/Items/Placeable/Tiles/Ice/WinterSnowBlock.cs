@@ -20,6 +20,7 @@ public class WinterSnowBlock : ModTile
         MineResist = 0.5f;
         AddMapEntry(new Color(211, 236, 241));
         TileID.Sets.Snow[Type] = true;
+        TileID.Sets.SnowBiome[Type] = 3;
         TileID.Sets.CanBeClearedDuringOreRunner[Type] = false;
         TileID.Sets.HasSlopeFrames[Type] = true;
         TileID.Sets.Conversion.Snow[Type] = true;
@@ -30,7 +31,7 @@ public class WinterSnowBlock : ModTile
 
     public override void RandomUpdate(int i, int j)
     {
-        if (WorldGen.SolidTile(i + 1, j))
+        if (!WorldGen.SolidTile(i + 1, j))
         {
             ParticleSystem.SpawnParticle<AfterDustParticleRendererForSnowballs>(
                 ParticleID.SnowBall,
@@ -47,7 +48,7 @@ public class WinterSnowBlock : ModTile
             }
 
         }
-        if (WorldGen.SolidTile(i - 1, j))
+        if (!WorldGen.SolidTile(i - 1, j))
         {
             ParticleSystem.SpawnParticle<AfterDustParticleRendererForSnowballs>(
                 ParticleID.SnowBall,
