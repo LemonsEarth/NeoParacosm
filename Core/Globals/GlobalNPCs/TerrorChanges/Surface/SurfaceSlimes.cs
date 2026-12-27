@@ -12,7 +12,7 @@ public class SurfaceSlimes : TerrorNPC
     public int OriginalWidth { get; set; } = 0;
     public int OriginalHeight { get; set; } = 0;
 
-    public override bool Applies(NPC NPC, bool lateInstantiation)
+    public override bool Applies(NPC NPC)
     {
         return NPC.type == NPCID.BlueSlime;
     }

@@ -4,10 +4,15 @@ public class TerrorNPC : GlobalNPC
 {
     public override bool InstancePerEntity => true;
 
-    public virtual bool Applies(NPC NPC, bool lateInstantiation) => true;
+    public virtual bool Applies(NPC NPC) => true;
 
-    public sealed override bool AppliesToEntity(NPC NPC, bool lateInstantiation)
+    public override bool AppliesToEntity(NPC NPC, bool lateInstantiation)
     {
-        return TerrorSystem.TerrorModeActive && Applies(NPC, lateInstantiation);
+        return true;
+    }
+
+    public override GlobalNPC NewInstance(NPC target)
+    {
+        return TerrorSystem.TerrorModeActive && Applies(target) ? base.NewInstance(target) : null;
     }
 }

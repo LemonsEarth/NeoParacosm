@@ -2,6 +2,7 @@
 using NeoParacosm.Content.NPCs.Friendly.Quest.Researcher;
 using NeoParacosm.Content.Projectiles.Hostile.Death;
 using NeoParacosm.Content.Projectiles.Hostile.Evil.DreadlordProjectiles;
+using NeoParacosm.Core.Systems.TerrorMode;
 using NeoParacosm.Core.UI.ResearcherUI.Ascension;
 using System.Collections.Generic;
 using Terraria.DataStructures;
@@ -79,7 +80,7 @@ public class NPPlayer : ModPlayer
             }
             BlockProjectileCollision(projectile);
         }
-        //Main.NewText(WorldGen.AllowedToSpreadInfections);
+        //Main.NewText(TerrorSystem.TerrorModeActive);
     }
 
     /// <summary>

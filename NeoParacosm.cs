@@ -27,6 +27,5 @@ public partial class NeoParacosm : Mod
     public override void Load()
     {
         Instance = this;
-
     }
 }

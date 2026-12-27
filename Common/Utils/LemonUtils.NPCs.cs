@@ -14,6 +14,22 @@ public static partial class LemonUtils
     /// <returns></returns>
     public static bool IsHard() => Main.masterMode || Main.getGoodWorld;
 
+    public static void PrintAI(this NPC npc)
+    {
+        Main.NewText("ai0: " + npc.ai[0]);
+        Main.NewText("ai1: " + npc.ai[1]);
+        Main.NewText("ai2: " + npc.ai[2]);
+        Main.NewText("ai3: " + npc.ai[3]);
+    }
+
+    public static void PrintLocalAI(this NPC npc)
+    {
+        Main.NewText("localAI0: " + npc.localAI[0]);
+        Main.NewText("localAI1: " + npc.localAI[1]);
+        Main.NewText("localAI2: " + npc.localAI[2]);
+        Main.NewText("localAI3: " + npc.localAI[3]);
+    }
+
     public static NPGlobalNPC NP(this NPC npc)
     {
         return npc.GetGlobalNPC<NPGlobalNPC>();

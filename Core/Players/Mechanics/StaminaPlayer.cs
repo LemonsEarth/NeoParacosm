@@ -60,7 +60,7 @@ public class StaminaPlayer : ModPlayer
 
     public override void PreUpdateMovement()
     {
-
+        StaminaRegenDelay = 60;
     }
 
     public override void UpdateEquips()
@@ -134,6 +134,10 @@ public class StaminaPlayer : ModPlayer
     public void DashingStaminaConsumption()
     {
         DashDelayFrameCounter();
+        if (Stamina < DashingStaminaCost)
+        {
+            Player.dashDelay = 2;
+        }
         if (DashJustStarted)
         {
             ConsumeStamina(DashingStaminaCost);

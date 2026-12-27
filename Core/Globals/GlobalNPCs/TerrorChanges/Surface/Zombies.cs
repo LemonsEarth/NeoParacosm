@@ -6,9 +6,7 @@ namespace NeoParacosm.Core.Globals.GlobalNPCs.TerrorChanges.Surface;
 
 public class Zombies : TerrorNPC
 {
-    public override bool InstancePerEntity => true;
-
-    public override bool Applies(NPC NPC, bool lateInstantiation)
+    public override bool Applies(NPC NPC)
     {
         return NPC.type == NPCID.Zombie;
     }
@@ -20,7 +18,7 @@ public class Zombies : TerrorNPC
 
     public override void OnSpawn(NPC npc, IEntitySource source)
     {
-        if (Main.rand.NextBool(10))
+        if (Main.rand.NextBool(10)) // Random herpling ai
         {
             npc.aiStyle = NPCAIStyleID.Herpling;
         }

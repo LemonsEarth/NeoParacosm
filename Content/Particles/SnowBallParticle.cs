@@ -1,4 +1,5 @@
-﻿using NeoParacosm.Content.Items.Placeable.Tiles.Ice;
+﻿using Microsoft.Xna.Framework.Design;
+using NeoParacosm.Content.Items.Placeable.Tiles.Ice;
 using NeoParacosm.Core.Systems.Particles;
 
 namespace NeoParacosm.Content.Particles;
