@@ -17,6 +17,7 @@ public abstract class ParticleID
         Circle = ParticleSystem.RegisterParticle(new CircleParticle());
         Glowy = ParticleSystem.RegisterParticle(new GlowyParticle());
         SnowBall = ParticleSystem.RegisterParticle(new SnowBallParticle());
+        Bone = ParticleSystem.RegisterParticle(new BoneParticle());
     }
 
     public static int Count => ParticleSystem.TypesByID.Count;
@@ -47,4 +48,10 @@ public abstract class ParticleID
     /// data[0] - Duration
     /// </summary>
     public static int SnowBall;
+
+    /// <summary>
+    /// data[0] - Duration
+    /// data[1] - Rotation speed
+    /// </summary>
+    public static int Bone;
 }

@@ -104,7 +104,6 @@ public partial class Grimstagg : ModNPC
 
     public override void AI()
     {
-        NPC.rotation = 0;
         NPC.spriteDirection = -1;
 
         if (MassNPC == null || !MassNPC.active || MassNPC.type != NPCType<GrimstaggMass>())
@@ -125,7 +124,7 @@ public partial class Grimstagg : ModNPC
             AITimer++;
             return;
         }
-        NPC.MoveToPos(player.Center, 0.2f, 0.2f, 0.3f, 0.3f);
+        //NPC.MoveToPos(player.Center, 0.2f, 0.2f, 0.3f, 0.3f);
         DespawnCheck();
 
         AttackControl();

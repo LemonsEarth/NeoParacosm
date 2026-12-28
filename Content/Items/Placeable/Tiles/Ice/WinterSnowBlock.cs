@@ -1,6 +1,7 @@
 ﻿using NeoParacosm.Content.Projectiles.Hostile.Ice;
 using NeoParacosm.Core.Systems.Particles;
 using NeoParacosm.Core.Systems.Particles.Renderers;
+using NeoParacosm.Core.Systems.TerrorMode;
 
 namespace NeoParacosm.Content.Items.Placeable.Tiles.Ice;
 
@@ -31,6 +32,10 @@ public class WinterSnowBlock : ModTile
 
     public override void RandomUpdate(int i, int j)
     {
+        if (!TerrorSystem.TerrorModeActive)
+        {
+            return;
+        }
         if (!WorldGen.SolidTile(i + 1, j))
         {
             ParticleSystem.SpawnParticle<AfterDustParticleRendererForSnowballs>(

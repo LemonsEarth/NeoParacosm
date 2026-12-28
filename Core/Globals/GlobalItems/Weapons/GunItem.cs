@@ -1,15 +1,16 @@
-﻿using System.Collections.Generic;
+﻿using NeoParacosm.Core.Systems.TerrorMode;
+using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.DataStructures;
 
 namespace NeoParacosm.Core.Globals.GlobalItems.Weapons;
 
-public class GunItem : GlobalItem
+public class GunItem : TerrorItem
 {
     public override bool InstancePerEntity => true;
     int baseJamChanceDenominator = 16;
     int jamChanceDenominator = 16;
-    public override bool AppliesToEntity(Item entity, bool lateInstantiation)
+    public override bool Applies(Item entity)
     {
         return entity.useAmmo == AmmoID.Bullet;
     }

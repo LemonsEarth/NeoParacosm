@@ -85,15 +85,18 @@ public partial class Grimstagg : ModNPC
         Rectangle frame = HeadTex.Frame(1, 3, 0, (int)CurrentHeadFrame);
         Vector2 headOffset = new Vector2(-NPC.spriteDirection * 45, -45).RotatedBy(NPC.rotation);
         Vector2 headPos = NPC.Center + headOffset;
+        NPC.spriteDirection = -LemonUtils.Sign(NPC.Center.DirectionTo(headLookAtPos).X, 1);
+        float rotation = headPos.DirectionTo(headLookAtPos).ToRotation();
+        if (NPC.spriteDirection == 1)
         sb.Draw(
             HeadTex.Value,
             headPos - screenPos,
             frame,
             drawColor,
-            headPos.DirectionTo(headLookAtPos).ToRotation(),
+            rotation,
             frame.Size() * 0.5f,
             NPC.scale,
-            LemonUtils.SpriteDirectionToSpriteEffects(NPC.spriteDirection),
+            SpriteEffects.None,
             0
             );
     }
