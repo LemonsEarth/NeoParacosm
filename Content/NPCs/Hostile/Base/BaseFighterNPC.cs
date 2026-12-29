@@ -102,6 +102,12 @@ public abstract partial class BaseFighterNPC : ModNPC
         }
     }
 
+    public virtual void PatrollingAction()
+    {
+        MoveToPos(CurrentPatrolPos, MovementSpeed);
+        FacePosition(CurrentPatrolPos);
+    }
+
     public void PatrollingBehavior()
     {
         //Dust.NewDustPerfect(CurrentPatrolPos, DustID.GemDiamond, Vector2.Zero).noGravity = true;
@@ -145,8 +151,7 @@ public abstract partial class BaseFighterNPC : ModNPC
                 }
                 CantReachPatrolPositionTimer++;
             }
-            MoveToPos(CurrentPatrolPos, MovementSpeed);
-            FacePosition(CurrentPatrolPos);
+            PatrollingAction();
         }
         else
         {
@@ -160,11 +165,8 @@ public abstract partial class BaseFighterNPC : ModNPC
         }
     }
 
-    public void ChasingBehavior()
+    public virtual void ChasingAction()
     {
-        //Dust.NewDustPerfect(LastSeenTargetPos, DustID.GemDiamond, Vector2.Zero).noGravity = true;
-        CantReachPatrolPositionTimer = 0;
-        InvestigatingTimer = 0;
         MoveToPos(LastSeenTargetPos, MovementSpeed);
         FacePosition(LastSeenTargetPos);
 
@@ -179,10 +181,16 @@ public abstract partial class BaseFighterNPC : ModNPC
         }
     }
 
-    public void InvestigatingBehavior()
+    public void ChasingBehavior()
     {
         //Dust.NewDustPerfect(LastSeenTargetPos, DustID.GemDiamond, Vector2.Zero).noGravity = true;
         CantReachPatrolPositionTimer = 0;
+        InvestigatingTimer = 0;
+        ChasingAction();
+    }
+
+    public virtual void InvestigatingAction()
+    {
         MoveToPos(LastSeenTargetPos, MovementSpeed);
         FacePosition(LastSeenTargetPos);
 
@@ -190,6 +198,13 @@ public abstract partial class BaseFighterNPC : ModNPC
         {
             NPC.velocity.Y = -JumpHeight;
         }
+    }
+
+    public void InvestigatingBehavior()
+    {
+        //Dust.NewDustPerfect(LastSeenTargetPos, DustID.GemDiamond, Vector2.Zero).noGravity = true;
+        CantReachPatrolPositionTimer = 0;
+        InvestigatingAction();
 
         if (InvestigatingTimer < InvestigatingDuration)
         {
