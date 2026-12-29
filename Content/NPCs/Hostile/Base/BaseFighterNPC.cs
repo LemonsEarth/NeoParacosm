@@ -167,7 +167,7 @@ public abstract partial class BaseFighterNPC : ModNPC
 
     public virtual void ChasingAction()
     {
-        MoveToPos(LastSeenTargetPos, MovementSpeed);
+        MoveToPos(LastSeenTargetPos, ChaseSpeed);
         FacePosition(LastSeenTargetPos);
 
         if (LastSeenTargetPos.Y < NPC.Top.Y && IsGrounded() && !NextStepHasTile())
@@ -191,7 +191,7 @@ public abstract partial class BaseFighterNPC : ModNPC
 
     public virtual void InvestigatingAction()
     {
-        MoveToPos(LastSeenTargetPos, MovementSpeed);
+        MoveToPos(LastSeenTargetPos, ChaseSpeed);
         FacePosition(LastSeenTargetPos);
 
         if (LastSeenTargetPos.Y < NPC.Top.Y && IsGrounded() && !NextStepHasTile())
@@ -214,13 +214,18 @@ public abstract partial class BaseFighterNPC : ModNPC
 
     public override void OnSpawn(IEntitySource source)
     {
-        OriginalHomePosition = NPC.Center;
-        HomePosition = NPC.Center;
+        OriginalHomePosition = NPC.Center.ToTileCoordinates().ToWorldCoordinates();
+        HomePosition = NPC.Center.ToTileCoordinates().ToWorldCoordinates();
         CurrentPatrolPos = HomePosition;
     }
 
     public override void AI()
     {
+        if (!WorldGen.SolidTile(HomePosition.ToTileCoordinates()))
+        {
+            HomePosition = new Vector2(HomePosition.X, HomePosition.Y + 16);
+            CurrentPatrolPos = HomePosition;
+        }
         if (NPC.target == -1)
         {
             TryFindTarget();

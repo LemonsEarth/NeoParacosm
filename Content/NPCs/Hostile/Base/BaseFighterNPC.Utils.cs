@@ -78,7 +78,14 @@ public abstract partial class BaseFighterNPC : ModNPC
     public void FacePosition(Vector2 pos)
     {
         float toPosition = pos.X - NPC.Center.X;
-        NPC.spriteDirection = -LemonUtils.Sign(toPosition, 1);
+        if (SpriteFacesRight)
+        {
+            NPC.spriteDirection = -LemonUtils.Sign(toPosition, 1);
+        }
+        else
+        {
+            NPC.spriteDirection = LemonUtils.Sign(toPosition, 1);
+        }
     }
 
     public void MoveToPos(Vector2 position, float speed)

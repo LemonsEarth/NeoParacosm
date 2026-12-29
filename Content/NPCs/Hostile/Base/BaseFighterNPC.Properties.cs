@@ -8,8 +8,10 @@ public abstract partial class BaseFighterNPC : ModNPC
 {
     public int AITimer = 0;
 
+    public virtual bool SpriteFacesRight => true;
+
     public virtual float MovementSpeed => 2f;
-    public virtual float ChaseSpeed => 8f;
+    public virtual float ChaseSpeed => 5f;
     public virtual float Acceleration => 0.05f;
     public virtual float JumpHeight => 6f;
     public virtual float AggroRange => 400f;
