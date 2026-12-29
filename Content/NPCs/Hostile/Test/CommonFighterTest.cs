@@ -1,4 +1,4 @@
-﻿using NeoParacosm.Content.Dusts;
+using NeoParacosm.Content.Dusts;
 using System.IO;
 
 namespace NeoParacosm.Content.NPCs.Hostile.Test;
