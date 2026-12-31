@@ -1,4 +1,5 @@
-﻿using NeoParacosm.Content.Items.Weapons.Magic;
+﻿using NeoParacosm.Content.Items.Placeable.Tiles.Ice;
+using NeoParacosm.Content.Items.Weapons.Magic;
 using NeoParacosm.Content.NPCs.Hostile.Base;
 using NeoParacosm.Content.Projectiles.Hostile.Ice;
 using System.Collections.Generic;
@@ -136,6 +137,7 @@ public class FrostGoblinThrowing : BaseFighterNPC
 
     public override void ModifyNPCLoot(NPCLoot npcLoot)
     {
+        npcLoot.Add(ItemDropRule.Common(ItemType<FrozenFossilItem>(), 3, 2, 4));
         /*npcLoot.Add(ItemDropRule.NormalvsExpert(ItemType<IceCometStaff>(), 2, 1));
         npcLoot.Add(ItemDropRule.Common(ItemID.IceBlock, minimumDropped: 20, maximumDropped: 50));
         npcLoot.Add(ItemDropRule.Common(ItemID.FlinxFur, 4, minimumDropped: 4, maximumDropped: 8));

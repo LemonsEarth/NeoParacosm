@@ -1,6 +1,6 @@
 ﻿using Terraria.Audio;
 
-namespace NeoParacosm.Content.Projectiles.Hostile.Ice.EmperorColdsteel;
+namespace NeoParacosm.Content.Projectiles.Hostile.Ice;
 
 public class IceSpike : ModProjectile
 {

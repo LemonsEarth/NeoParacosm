@@ -3232,11 +3232,20 @@ EnergyCrystal: {
 }
 
 SimpleGoldenChestItem: {
-	DisplayName: Simple Golden Chest Item
+	DisplayName: Simple Golden Chest
 	Tooltip: ""
 }
 
 SimpleIceChestItem: {
-	DisplayName: Simple Ice Chest Item
+	DisplayName: Simple Ice Chest
 	Tooltip: ""
+}
+
+IceBlockHead: {
+	DisplayName: Ice Block Head
+	Tooltip:
+		'''
+		Increases damage reduction by {0}%
+		Fire a burst of ice spikes when hit
+		'''
 }

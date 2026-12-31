@@ -60,7 +60,6 @@ public class TemperaturePlayer : ModPlayer
 
     public override void PostUpdate()
     {
-        if (!TerrorSystem.TerrorModeActive) return;
         //Player.potionDelay = 0;
 
         //Player.ClearBuff(BuffID.PotionSickness);
@@ -70,8 +69,8 @@ public class TemperaturePlayer : ModPlayer
         CheckAndAddWaterTemperature();
         CheckAndAddLavaTemperature();
         AddSeasonTemperature();
-        CurrentTemperature = 0;
-        TargetTemperature = 0;
+        //CurrentTemperature = 0;
+        //TargetTemperature = 0;
         LerpCurrentTemperature();
     }
 
@@ -357,8 +356,28 @@ public class TemperaturePlayer : ModPlayer
     {
         if (!Main.dedServ)
         {
-            HeatShaderControl();
-            ColdShaderControl();
+            if (!TerrorSystem.TerrorModeActive)
+            {
+                if (Filters.Scene["NeoParacosm:WavyShader"].IsActive())
+                {
+                    Filters.Scene.Deactivate("NeoParacosm:WavyShader");
+                }
+
+                if (Filters.Scene["NeoParacosm:VignetteShader"].IsActive())
+                {
+                    Filters.Scene.Deactivate("NeoParacosm:VignetteShader");
+                }
+                return;
+            }
+
+            if (CurrentTemperature > HeatTolerance)
+            {
+                HeatShaderControl();
+            }
+            else
+            {
+                ColdShaderControl();
+            }
         }
 
         if (!TerrorSystem.TerrorModeActive) return;
@@ -375,12 +394,12 @@ public class TemperaturePlayer : ModPlayer
 
     public override void PreUpdateBuffs()
     {
-        if (!TerrorSystem.TerrorModeActive) return;
         TemperatureBuffControl();
     }
 
     void TemperatureBuffControl()
     {
+        if (!TerrorSystem.TerrorModeActive) return;
         if (CurrentTemperature <= SuperColdTolerance)
         {
             Player.AddBuff(BuffType<SuperColdDebuff>(), 2);
@@ -424,7 +443,9 @@ public class TemperaturePlayer : ModPlayer
         }
         Filters.Scene["NeoParacosm:VignetteShader"].GetShader().UseIntensity(vignetteIntensity * 1);
         Filters.Scene["NeoParacosm:VignetteShader"].GetShader().UseProgress(vignetteIntensity * 1);
+
         Filters.Scene["NeoParacosm:VignetteShader"].GetShader().UseColor(Color.Red);
+
     }
 
     void ColdShaderControl()
@@ -447,6 +468,9 @@ public class TemperaturePlayer : ModPlayer
         }
         Filters.Scene["NeoParacosm:VignetteShader"].GetShader().UseIntensity(vignetteIntensity * 1);
         Filters.Scene["NeoParacosm:VignetteShader"].GetShader().UseProgress(vignetteIntensity * 1);
-        Filters.Scene["NeoParacosm:VignetteShader"].GetShader().UseColor(Color.Blue);
+        if (CurrentTemperature < ColdTolerance)
+        {
+            Filters.Scene["NeoParacosm:VignetteShader"].GetShader().UseColor(Color.Blue);
+        }
     }
 }

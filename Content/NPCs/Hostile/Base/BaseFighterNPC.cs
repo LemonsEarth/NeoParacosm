@@ -17,7 +17,6 @@ public abstract partial class BaseFighterNPC : ModNPC
     {
         foreach (var player in Main.ActivePlayers)
         {
-            //Main.NewText(player.name);
             if (!player.IsAlive() || player.npcTypeNoAggro[Type])
             {
                 continue;

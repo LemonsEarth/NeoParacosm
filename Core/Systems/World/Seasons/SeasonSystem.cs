@@ -28,8 +28,8 @@ public class SeasonSystem : ModSystem
 
     public override void PreUpdateWorld()
     {
-        if (!TerrorSystem.TerrorModeActive) return;
         SetCurrentSeason();
+        if (!TerrorSystem.TerrorModeActive) return;
         CurrentSeason.Update();
     }
 
