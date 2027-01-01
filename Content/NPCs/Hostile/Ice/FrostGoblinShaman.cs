@@ -90,6 +90,7 @@ public class FrostGoblinShaman : BaseFighterNPC
     {
         if (IsGrounded() && NPC.Center.DistanceSQ(NPC.GetTarget().Center) < 400 * 400 && conjuringCooldown <= 0)
         {
+
             conjuring = true;
         }
 
@@ -137,7 +138,7 @@ public class FrostGoblinShaman : BaseFighterNPC
                                     Vector2.Zero,
                                     ProjectileType<IceBlockProjHostile>(),
                                     0,
-                                    ai0: 1,
+                                    ai0: Main.rand.Next(600, 900),
                                     ai1: targetTileWorld.X,
                                     ai2: targetTileWorld.Y
                                     );

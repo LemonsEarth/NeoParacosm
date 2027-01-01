@@ -45,7 +45,7 @@ public class FrostGoblinThrowing : BaseFighterNPC
     {
         if (throwing)
         {
-            if (throwingTimer < 20)
+            if (throwingTimer < 25)
             {
                 NPC.frame.Y = 4 * frameHeight;
             }
@@ -99,13 +99,14 @@ public class FrostGoblinThrowing : BaseFighterNPC
             FacePosition(NPC.GetTarget().Center);
             if (throwingTimer >= 30 && throwCount < 3)
             {
+                SoundEngine.PlaySound(SoundID.Item1 with { PitchRange = (-0.2f, 0.2f)}, NPC.Center);
                 if (LemonUtils.NotClient())
                 {
                     LemonUtils.QuickProj(
                         NPC,
-                        NPC.Top,
-                        NPC.Top.DirectionTo(NPC.GetTarget().Center) * 15,
-                        ProjectileID.SnowBallHostile
+                        NPC.Center,
+                        NPC.Center.DirectionTo(NPC.GetTarget().Center) * 10 - Vector2.UnitY * 2,
+                        ProjectileType<SpikySnowballHostile>()
                         );
                 }
                 throwingTimer = 0;

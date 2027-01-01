@@ -9,7 +9,8 @@ public partial class NeoParacosm : Mod
     {
         CurseLevelSync,
         EnergyCrystalSync,
-        InventorySlotLockSync
+        InventorySlotLockSync,
+        CrestSync
     }
 
     public override void HandlePacket(BinaryReader reader, int whoAmI)
@@ -26,6 +27,9 @@ public partial class NeoParacosm : Mod
                 break;
             case MessageType.InventorySlotLockSync:
                 HandleInventorySlotLockSync(reader, whoAmI);
+                break;
+            case MessageType.CrestSync:
+                HandleCrestSync(reader, whoAmI);
                 break;
         }
     }
@@ -56,6 +60,17 @@ public partial class NeoParacosm : Mod
     {
         byte playerNumber = reader.ReadByte();
         InventorySlotLockPlayer player = Main.player[playerNumber].GetModPlayer<InventorySlotLockPlayer>();
+        player.ReceivePlayerSync(reader);
+        if (Main.netMode == NetmodeID.Server)
+        {
+            player.SyncPlayer(-1, whoAmI, false);
+        }
+    }
+
+    void HandleCrestSync(BinaryReader reader, int whoAmI)
+    {
+        byte playerNumber = reader.ReadByte();
+        CrestPlayer player = Main.player[playerNumber].GetModPlayer<CrestPlayer>();
         player.ReceivePlayerSync(reader);
         if (Main.netMode == NetmodeID.Server)
         {

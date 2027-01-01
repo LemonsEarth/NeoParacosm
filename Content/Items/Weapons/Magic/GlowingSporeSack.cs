@@ -40,7 +40,7 @@ public class GlowingSporeSack : ModItem
         {
             if (Main.myPlayer == player.whoAmI)
             {
-                Projectile.NewProjectile(source, position, velocity.RotatedBy(Main.rand.NextFloat(-MathHelper.PiOver4 / 2, MathHelper.PiOver4 / 2)) * Main.rand.NextFloat(2f, 4f), ProjectileType<MushroomGas>(), damage, knockback, player.whoAmI);
+                Projectile.NewProjectile(source, position, velocity.RotatedBy(Main.rand.NextFloat(-MathHelper.PiOver4 / 2, MathHelper.PiOver4 / 2)) * Main.rand.NextFloat(2f, 4f), ProjectileType<MushroomGas>(), damage, knockback, player.whoAmI, ai2: 420);
             }
         }
 

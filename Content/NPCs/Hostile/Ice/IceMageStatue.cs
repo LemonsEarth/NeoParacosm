@@ -71,9 +71,13 @@ public class IceMageStatue : ModNPC
 
     }
 
+    public override void UpdateLifeRegen(ref int damage)
+    {
+        NPC.DOTDebuff(10, ref damage);
+    }
+
     public override void AI()
     {
-
         AITimer++;
     }
 

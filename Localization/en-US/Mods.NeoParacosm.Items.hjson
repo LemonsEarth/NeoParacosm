@@ -3249,3 +3249,17 @@ IceBlockHead: {
 		Fire a burst of ice spikes when hit
 		'''
 }
+
+BeastClaws: {
+	DisplayName: Beast Claws
+	Tooltip: 
+	'''
+	Greatly increases range, attack speed and critical strike chance as your health gets lower
+	Gains massive boosts if the player is a werewolf or merfolk
+	'''
+}
+
+GlowingCargoBag: {
+	DisplayName: Glowing Cargo Bag
+	Tooltip: ""
+}

@@ -1,11 +1,12 @@
-﻿using System.Linq;
+﻿using NeoParacosm.Core.Systems.TerrorMode;
+using System.Linq;
 
 namespace NeoParacosm.Core.Globals.GlobalItems.TerrorChanges;
 
-public class RodOfHarmony : GlobalItem
+public class RodOfHarmony : TerrorItem
 {
     public override bool InstancePerEntity => true;
-    public override bool AppliesToEntity(Item entity, bool lateInstantiation)
+    public override bool Applies(Item entity)
     {
         return entity.type == ItemID.RodOfHarmony;
     }

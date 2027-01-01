@@ -88,8 +88,8 @@ public class IceMage : ModNPC
                 fired = true;
                 if (LemonUtils.NotClient())
                 {
-                    Vector2 dir = NPC.Center.DirectionTo(player.Center)* Main.rand.NextFloat(3, 5);
-                    LemonUtils.QuickProj(NPC, NPC.Center, dir, ProjectileType<IceBlockProjHostile>(), ai0: 300, ai1: player.Center.X, ai2: player.Center.Y);
+                    Vector2 dir = NPC.Center.DirectionTo(player.Center) * Main.rand.NextFloat(3, 5);
+                    LemonUtils.QuickProj(NPC, NPC.Center, dir, ProjectileType<IceBlockProjHostile>(), ai0: 600, ai1: player.Center.X, ai2: player.Center.Y);
                 }
             }
         }

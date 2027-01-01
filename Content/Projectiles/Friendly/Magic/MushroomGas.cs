@@ -10,6 +10,7 @@ public class MushroomGas : ModProjectile, IShaderProjectile
     public MiscShaderData ShaderData => ProjectileShaderRenderer.GetMiscShader("GasShader");
     ref float AITimer => ref Projectile.ai[0];
     ref float RandomRot => ref Projectile.ai[1];
+    ref float TimeLeft => ref Projectile.ai[2];
     int despawnTimer = 0;
 
     public override void SetStaticDefaults()
@@ -23,7 +24,7 @@ public class MushroomGas : ModProjectile, IShaderProjectile
         Projectile.width = 24;
         Projectile.height = 24;
         Projectile.friendly = true;
-        Projectile.timeLeft = 420;
+        Projectile.timeLeft = 999;
         Projectile.penetrate = 6;
         Projectile.stopsDealingDamageAfterPenetrateHits = true;
         Projectile.Opacity = 0f;
@@ -63,10 +64,15 @@ public class MushroomGas : ModProjectile, IShaderProjectile
             RandomRot = Main.rand.NextFloat(0.5f, 3);
         }
         Projectile.velocity *= 0.98f;
-        if (Projectile.timeLeft < 30)
+        if (AITimer > TimeLeft - 30)
         {
             despawnTimer++;
             Projectile.Opacity = MathHelper.Lerp(1, 0, despawnTimer / 30f);
+        }
+
+        if (AITimer > TimeLeft)
+        {
+            Projectile.Kill();
         }
 
         if (AITimer < 30)
